@@ -1,0 +1,18 @@
+{
+  "short_name": "TITÁN V22",
+  "name": "TITÁN V22 - ELOHIM SYSTEMS",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#0f172a",
+  "display": "standalone",
+  "scope": "./",
+  "theme_color": "#1e293b",
+  "description": "Sistema de gestión logística y POS profesional para móviles."
+}
